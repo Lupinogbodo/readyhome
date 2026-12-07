@@ -1,5 +1,7 @@
 # Readyhome
 
+## URL: https://readyhome-psi.vercel.app/
+
 Household disaster readiness, made specific. Tell it who lives in your home (adults, older people, children, babies, pets), how many days to prepare for, which hazards you face and any special needs. It works out the quantities for your emergency kit, builds a checklist you can tick off, and gives you a one-page family plan to print.
 
 ## What it covers
